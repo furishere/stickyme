@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --yellow : #FFF1A8; 
+  --yellow-d : #e8d97f;
+  --pink : #FFC9DE;
+  --pink-d :#f0a8c4;
+  --blue : #B9DCFF ;
+  --blue-d : #8fc2f2;
+  --green : #C3F0C8;
+  --green-d : #9adba1;
+  --orange : #FFD2A3;
+  --orange-d : #f2b46e;
+  --purple : #DDC8FB ;
+  --purple-d :#c1a3f0;
+  --black-1 : #2B2A28;
+  --gray-1: #8A8780;
+  --gray-2: #FAF9F6;
+  --line : #e8e6df;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-kalam);
+  --color-yellow : var(--yellow);
+  --color-yellow-d : var(--yellow-d);
+  --color-pink : var(--pink);
+  --color-pink-d : var(--pink-d);
+  --color-blue : var(--blue);
+  --color-blue-d : var(--blue-d);
+  --color-green : var(--green);
+  --color-green-d : var(--green-d);
+  --color-orange : var(--orange);
+  --color-orange-d : var(--orange-d);
+  --color-purple : var(--purple);
+  --color-purple-d : var(--purple-d);
+  --color-black-1 : var(--black-1);
+  --color-gray-1 : var(--gray-1);
+  --color-gray-2 : var(--gray-2);
+  --color-line : var(--line);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
