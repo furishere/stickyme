@@ -1,20 +1,19 @@
 import React from 'react'
+import { CircleProps, colors, colorsd } from './Circle'
 
-interface StickyNote {
-    text : string,
 
-}
-
-function Stickynote() {
+function Stickynote({
+  color
+}:CircleProps) {
   return <div className='mt-4'>
-    <div className='bg-yellow w-50 h-50'>
+    <div className={`${colors[color]} w-50 h-50`}>
     <textarea
-    defaultValue={"Write something..."}
-    className='mt-8 mx-4 outline-none border-none resize-none font-mono'
-    >
-    </textarea>
+    placeholder='write something...'
+    rows={7}
+    className='mt-5 mx-4 outline-none border-none resize-none font-mono scrollbar-none placeholder:font-mono'
+    />
+    <div className={`${colorsd[color]} h-1.5`}></div>
     </div>
-    <div className='bg-yellow-d h-1'></div>
   </div>
 }
 

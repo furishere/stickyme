@@ -1,8 +1,15 @@
-import React from 'react'
-import Circle from './Circle'
+"use client"
+import React, { useState } from 'react'
+import Circle, { Color } from './Circle'
 
-function Navbar() {
-    type Color  = "yellow"| "pink"| "blue"| "green"| "orange"| "purple";
+interface NavBarProp  {
+    onAddNote : (color : Color) => void;
+}
+
+function Navbar({
+    onAddNote
+}: NavBarProp) {
+    const[selectedColor, setSelectedColor] = useState<Color>('yellow')
 
     const colors : Color[]  = ["yellow", "pink", "blue", "green", "orange", "purple"]
 
@@ -17,11 +24,14 @@ function Navbar() {
             </div>
             <div className='mr-2 flex gap-1 bg-gray-2 rounded-3xl py-1 px-2 border border-line'>
             {colors.map(color => (
-                <Circle key={color} color={color}/>
+                <Circle
+                onClick={() => setSelectedColor(color)}
+                key={color} color={color}/>
             ))}
             </div>
             <div className='mr-2'>
-                <button className='font-inter text-[14px] bg-black-1 rounded-3xl cursor-pointer px-4 py-2 text-white'> + Add note </button>
+                <button
+                onClick={() => onAddNote(selectedColor) }                 className='font-inter text-[14px] bg-black-1 rounded-3xl cursor-pointer px-4 py-2 text-white'> + Add note </button>
             </div>
         </div>
     </div>

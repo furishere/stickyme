@@ -1,10 +1,13 @@
 import React from 'react'
 
+export type Color  = "yellow"| "pink"| "blue"| "green"| "orange"| "purple";
+
 export interface CircleProps {
-    color : "yellow" | "pink" | "blue" | "green" | "orange" | "purple"
+    color : Color,
+    onClick? : () => void
 }
 
-const colors = {
+export const colors = {
     yellow : "bg-yellow",
     pink : "bg-pink",
     blue : "bg-blue",
@@ -13,11 +16,26 @@ const colors = {
     purple : "bg-purple"
 }
 
-function Circle({color} : CircleProps ) {
-  return <div className={`rounded-full w-7 cursor-pointer h-7
+export const colorsd = {
+    yellow : "bg-yellow-d",
+    pink : "bg-pink-d",
+    blue : "bg-blue-d",
+    green : "bg-green-d",
+    orange : "bg-orange-d",
+    purple : "bg-purple-d"
+}
+
+
+function Circle({
+    color,
+    onClick
+} : CircleProps ) {
+  return <button
+  onClick={onClick} 
+  className={`rounded-full w-7 cursor-pointer h-7 focus:outline-1
   ${colors[color]}`
   }>
-  </div>
+  </button>
 }
 
 export default Circle
