@@ -1,6 +1,8 @@
 "use client"
 import React, { useState } from 'react'
 import Circle, { Color } from './Circle'
+import { FiGithub } from "react-icons/fi";
+import Link from 'next/link';
 
 interface NavBarProp  {
     onAddNote : (color : Color) => void;
@@ -32,6 +34,11 @@ function Navbar({
             <div className='mr-2'>
                 <button
                 onClick={() => onAddNote(selectedColor) }                 className='font-inter text-[14px] bg-black-1 rounded-3xl cursor-pointer px-4 py-2 text-white'> + Add note </button>
+            </div>
+            <div className='p-2'>
+                <Link href={"https://github.com/furishere/stickyme"}>
+                <FiGithub size={20}/>
+                </Link>
             </div>
         </div>
     </div>

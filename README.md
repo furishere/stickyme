@@ -20,20 +20,20 @@
 
 ##  Features
 
-*  **Create sticky notes** — Add a new note whenever you need one.
-*  **Choose colors** — Pick from different sticky-note colors.
-*  **Write anything** — Use your notes for thoughts, reminders, ideas, or random stuff.
-*  **Random placement** — Notes appear around the wall instead of being stacked in one place.
-* **Simple interface** — No unnecessary features or complicated UI.
-*  **Runs in the browser** — No installation required.
+*  **Create sticky notes** - Add a new note whenever you need one.
+*  **Choose colors** - Pick from different sticky-note colors.
+*  **Write anything** - Use your notes for thoughts, reminders, ideas, or random stuff.
+*  **Random placement** - Notes appear around the wall instead of being stacked in one place.
+* **Simple interface** - No unnecessary features or complicated UI.
+*  **Runs in the browser** - No installation required.
 
 ## Tech Stack
 
-* **Next.js** — React framework
-* **React** — UI library
-* **TypeScript** — Type safety
-* **Tailwind CSS** — Styling
-* **Vercel** — Deployment
+* **Next.js** - React framework
+* **React** - UI library
+* **TypeScript** - Type safety
+* **Tailwind CSS** - Styling
+* **Vercel** - Deployment
 
 ##  How It Works
 
